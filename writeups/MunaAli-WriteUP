@@ -1,7 +1,7 @@
-1. I feel we stayed on track with the initial idea we outlined in the scope; instead of changing what we set up, we expanded on ideas and implemented our stretch goals. The biggest change was the view 
-2. I learned during this project that separation of concerns is giving each class only one function, so if you change one class, it doesn't break the others. After this project, I now think about “if this changes, how would this change”
-3. It paid off when we created the graphical UI since we didn’t need to recode any of the previous classes.
-4. We were initially going to have the tip feature in the controller, but then we realized  the model test wouldn't reach it. If I could restart, I'd put the tip in the model instead. 
-5. MVC felt like overhead because our game was small, so the controller mostly just passed information between the model and the view. We kept it because it let us switch from the console to the graphical UI without changing the controller.
-6. In this program, we used AI to help us with something we had no idea how to do. This is  different from before where AI helped us with concepts we covered in class.
+I feel we stayed on track with the initial idea we outlined in the scope; instead of changing what we set up, we expanded on ideas and implemented our stretch goals. The biggest change was the view 
+I learned during this project that separation of concerns is giving each class only one function, so if you change one class, it doesn't break the others. After this project, I now think about “if this changes, how would this change”
+It paid off when we created the graphical UI since we didn’t need to recode any of the previous classes.
+We were initially going to have the tip feature in the controller, but then we realized  the model test wouldn't reach it. If I could restart, I'd put the tip in the model instead. 
+MVC felt like overhead because our game was small, so the controller mostly just passed information between the model and the view. We kept it because it let us switch from the console to the graphical UI without changing the controller.
+In this program, we used AI to help us with something we had no idea how to do. This is  different from before where AI helped us with concepts we covered in class.
 
