@@ -1,0 +1,7 @@
+From the spec we didn't change much other than make our MVP more ambitious as we realized we had more time to work on our vision compared to 
+the other projects. Separation of concerns means to group the potential issues you see in your project so you can not only track the workflow 
+better but also when errors do occur you can find and fix them more efficiently. Very similarly to what I just described when talking about 
+separation of concerns. Our D4 feature revealed that our design was nothing more than a framework for what could be a full fledged game. 
+The MVC was overall a positive but it created issues as it required more planning but any issues were solved with better communication between us.
+Across the 3 projects I learned to better prompt GenAI when I needed to utilize it, I can tell the quality of my prompts greatly improved and I 
+can solve issues with GenAI much better than I could in project 1.
